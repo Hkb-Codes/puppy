@@ -28,3 +28,7 @@ func FromV1(){
 func FromV2(){
     fmt.Println("Hi,I'am from version 2.0.0")
 }
+
+func FromV3(){
+     fmt.Println("Hi,I'am from version 3 .0.0")
+} 

@@ -1,4 +1,4 @@
-module github.com/Hkb-Codes/puppy
+module github.com/Hkb-Codes/puppy/v3
 
 go 1.27.4
 
