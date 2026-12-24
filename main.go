@@ -1,6 +1,8 @@
 package puppy
 
 import (
+	"fmt"
+
 	"github.com/Hkb-Codes/dog"
 )
 func Bark()string{
@@ -18,3 +20,7 @@ func BigBark()string{
 func BigBarks()string{
     return dog.WhenGrowsUp(Barks())
 }
+
+func FromV1(){
+    fmt.Println("Hi,I'am from version 1.0.0")
+} 
